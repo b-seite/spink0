@@ -1,15 +1,3 @@
-[submodule "modules/link"] 
-        path = modules/link 
-        url = https://github.com/ableton/link.git 
-[submodule "modules/portaudio"] 
-        path = modules/portaudio 
-        url = https://github.com/gglockner/portaudio.git 
-[submodule "modules/nmws"] 
-        path = modules/nmws 
-        url = https://github.com/shaduzlabs/nmws.git 
-[submodule "modules/cereal"] 
-        path = modules/cereal 
-        url = https://github.com/USCiLab/cereal.git 
-[submodule "modules/nanomsg"] 
-        path = modules/nanomsg 
-        url = https://github.com/nanomsg/nanomsg.git
+[submodule "modules/link"]
+	path = modules/link
+	url = https://github.com/Ableton/link.git

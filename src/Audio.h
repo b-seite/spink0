@@ -7,9 +7,13 @@
 
 #pragma once
 
-#include "Engine.h"
+#include <string>
+
 #include <ableton/link/HostTimeFilter.hpp>
+#include <ableton/platforms/Config.hpp>
 #include <portaudio.h>
+
+#include "Engine.h"
 
 // -------------------------------------------------------------------------------------------------
 
@@ -20,14 +24,32 @@ namespace pi
 
 // -------------------------------------------------------------------------------------------------
 
+//! Renders the clock (right channel) and reset (left channel) signals through PortAudio. On the
+//! spink0 these are the Pi's PWM audio pins (GPIO18 / GPIO13), buffered by the op-amp stage.
 class Audio
 {
 public:
-  Audio(ableton::Link& link);
+  //! Output device: the first one whose name contains $PINK_AUDIO_DEVICE if set, otherwise the
+  //! Pi's PWM output ("Headphones"), otherwise the default output device.
+  explicit Audio(ableton::Link& link);
   ~Audio();
+
+  Audio(const Audio&) = delete;
+  Audio& operator=(const Audio&) = delete;
+
   Engine& engine()
   {
     return m_engine;
+  }
+  const Engine& engine() const
+  {
+    return m_engine;
+  }
+
+  //! "<device name> @ <rate> Hz, latency <n> ms", for the log.
+  const std::string& description() const
+  {
+    return m_description;
   }
 
 private:
@@ -43,15 +65,12 @@ private:
   void start();
   void stop();
 
-#ifdef __APPLE__
-  ableton::link::HostTimeFilter<ableton::platforms::darwin::Clock> m_hostTimeFilter;
-#else
-  ableton::link::HostTimeFilter<typename ableton::Link::Clock> m_hostTimeFilter;
-#endif
+  ableton::link::HostTimeFilter<ableton::link::platform::Clock> m_hostTimeFilter;
 
   Engine m_engine;
   double m_sampleTime;
   PaStream* m_stream;
+  std::string m_description;
 };
 
 // -------------------------------------------------------------------------------------------------
