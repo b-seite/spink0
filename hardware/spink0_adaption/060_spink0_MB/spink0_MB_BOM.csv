@@ -21,4 +21,3 @@ Q1;Q2;Q3;Q4,BC849 -> BC548B (TO-92),TO_SOT_Packages_THT:TO-92_Inline,4,NXP,BC548
 U1,MP1469 -> THT-Ersatz (z.B. L7805CV TO-220 mit angepasster Beschaltung),Housings_DIP:DIP-6_W7.62mm,1,ST,L7805CV,Mouser,511-L7805CV
 U2,MCP6004,Housings_DIP:DIP-14_W7.62mm,1,Microchip Technology,MCP6004-I/P,Mouser,579-MCP6004-I/P
 CLK_OUT1;RST_OUT1;MIDI_OUT1,JACK_QINGPU,raffilibkicad:jack_qingpu,3,,,,
-J6;J5;J8;J7,GS3 (Pin-Header 1x03),Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm,4,Würth,61300311121,Mouser,732-61300311121
