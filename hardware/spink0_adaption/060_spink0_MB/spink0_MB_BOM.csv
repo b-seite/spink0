@@ -1,24 +1,23 @@
 Refs,Value,Footprint,QTY,MFR,MPN,SPR,SPN
-C1,22u,raffilibkicad:CP_Elec_5x5.3,1,Panasonic,EEE-FK1C220R,Mouser,667-EEE-FK1C220R
-C6,22u,raffilibkicad:CP_Elec_7.3x4.3,1,Panasonic,EEF-HX1D220R,Mouser,667-EEF-HX1D220R
-C7,100n,raffilibkicad:C_0805,1,AVX,08055C104KAT2A,Mouser,581-08055C104K
-C3,1u,raffilibkicad:C_0805,1,Taiyo Yuden,UMK212B7105KG-T,Mouser,963-UMK212B7105KG-T
-C4;C5,33n,raffilibkicad:C_0805,2,Kemet,C0805C333K5RACTU,Mouser,80-C0805C333K5R
-L1,INDUCTOR,raffilibkicad:Inductor_PSU_NLCV32T,1,TDK,NLCV32T-R10M-PFR,Mouser,810-NLCV32T-R10M-PFR
-L3,6.8uH,raffilibkicad:Inductor_SRN4018TA_bourns,1,Bourns,SRN4018TA-6R8M,Mouser,652-SRN4018TA-6R8M
+C1,22u,Capacitors_ThroughHole:CP_Radial_D5.0mm_P2.5mm,1,Nichicon,UES1C220MDD,Mouser,647-UES1C220MDD
+C6,22u,Capacitors_ThroughHole:CP_Radial_D8.0mm_P3.5mm,1,Nichicon,UES1E220MDD,Mouser,647-UES1E220MDD
+C7,100n,Capacitors_ThroughHole:C_Disc_D5.0mm_W2.5mm_P5.0mm,1,Kemet,C320C104K5R5TA,Mouser,80-C320C104K5R5TA
+C3,1u,Capacitors_ThroughHole:C_Disc_D5.0mm_W2.5mm_P5.0mm,1,Kemet,C320C105K5R5TA,Mouser,80-C320C105K5R5TA
+C4;C5,33n,Capacitors_ThroughHole:C_Disc_D5.0mm_W2.5mm_P5.0mm,2,Kemet,C320C333K5R5TA,Mouser,80-C320C333K5R5TA
+L1,INDUCTOR 0.1uH,Inductors_ThroughHole:L_Axial_D9.0mm_L5.0mm_P7.62mm_Horizontal,1,Bourns,78FR10J,Mouser,652-78FR10J
+L3,6.8uH,Inductors_ThroughHole:L_Axial_D9.0mm_L5.0mm_P7.62mm_Horizontal,1,Bourns,78F6R8J,Mouser,652-78F6R8J
 D2;D1,LED,raffilibkicad:LED_D3.0mm,2,Lite-On,LTL-4231N,Mouser,859-LTL-4231N
 P2;P4,CONN_02X05,raffilibkicad:PINHEAD_10_pin_jtag_connector,2,Amphenol FCI,20021111-00010T4LF,Mouser,649-221111-00010T4LF
 J1,PI_ZERO,raffilibkicad:PI_ZERO,1,,,your PI supplier,
 P1,CONN_02X05,raffilibkicad:Pin_Header_Angled_2x05_Pitch2.54mm_with_space_for_con,1,Amphenol FCI,649-68020-110HLF,Mouser,68020-110HLF
-R16,100k,raffilibkicad:R_0805,1,Yageo,RC0805FR-07100KL,Mouser,603-RC0805FR-07100KL
-R5;R6;R21;R24;R23,10k,raffilibkicad:R_0805,5,Vishay,CRCW080510K0FKEAC,Mouser,71-CRCW080510K0FKEAC
-R10;R7;R9;R8;R12;R11;R13;R4;R14;R15;R17;R18,1k,raffilibkicad:R_0805,12,Vishay,CRCW08051K00FKEAC,Mouser,71-CRCW08051K00FKEAC
-R22,220,raffilibkicad:R_0805,1,Bourns,CR0805-FX-2200GLF,Mouser,652-CR0805-FX2200GLF
-R2,40k2,raffilibkicad:R_0805,1,Yageo,RC0805FR-0740K2L,Mouser,603-RC0805FR-0740K2L
-R1,75k,raffilibkicad:R_0805,1,Vishay,CRCW080575K0FKEA,Mouser,71-CRCW0805-75K-E3
-R3,7k68,raffilibkicad:R_0805,1,Yageo,RC0805FR-077K68L,Mouser,603-RC0805FR-077K68L
-Q1;Q2;Q3;Q4,BC849,raffilibkicad:SOT-23,4,,,Mouser,771-BC849C-T/R
-U1,MP1469,raffilibkicad:SOT-23-6,1,MPS,MP1469GJ-Z,Mouser,946-MP1469GJZ
-U2,MCP6004,raffilibkicad:TSSOP-14_4.4x5mm_Pitch0.65mm,1,Microchip Techology,MCP6004-I/ST,Mouser,579-MCP6004-I/ST
+R16,100k,Resistors_ThroughHole:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,Yageo,CFR-25JB-52-100K,Mouser,603-CFR-25JB-52-100K
+R5;R6;R21;R24;R23,10k,Resistors_ThroughHole:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,5,Yageo,CFR-25JB-52-10K0,Mouser,603-CFR-25JB-52-10K0
+R10;R7;R9;R8;R12;R11;R13;R4;R14;R15;R17;R18,1k,Resistors_ThroughHole:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,12,Yageo,CFR-25JB-52-1K00,Mouser,603-CFR-25JB-52-1K00
+R22,220,Resistors_ThroughHole:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,Yageo,CFR-25JB-52-220R,Mouser,603-CFR-25JB-52-220R
+R2,40k2,Resistors_ThroughHole:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,Yageo,CFR-25JB-52-40K2,Mouser,603-CFR-25JB-52-40K2
+R1,75k,Resistors_ThroughHole:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,Yageo,CFR-25JB-52-75K0,Mouser,603-CFR-25JB-52-75K0
+R3,7k68,Resistors_ThroughHole:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,1,Yageo,CFR-25JB-52-7K68,Mouser,603-CFR-25JB-52-7K68
+Q1;Q2;Q3;Q4,BC849 -> BC548B (TO-92),TO_SOT_Packages_THT:TO-92_Inline,4,NXP,BC548B,215,Mouser,771-BC548B215
+U1,MP1469 -> THT-Ersatz (z.B. L7805CV TO-220 mit angepasster Beschaltung),Housings_DIP:DIP-6_W7.62mm,1,ST,L7805CV,Mouser,511-L7805CV
+U2,MCP6004,Housings_DIP:DIP-14_W7.62mm,1,Microchip Technology,MCP6004-I/P,Mouser,579-MCP6004-I/P
 CLK_OUT1;RST_OUT1;MIDI_OUT1,JACK_QINGPU,raffilibkicad:jack_qingpu,3,,,,
-J6;J5;J8;J7,GS3,raffilibkicad:solderbridge,4,,,,
